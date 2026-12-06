@@ -94,7 +94,7 @@ export default function Home() {
                     download
                     target="_blank"
                     rel="noreferrer"
-                    className="relative overflow-hidden px-5 py-2 border rounded-2xl group inline-block"
+                    className="relative overflow-hidden px-5 py-2 border rounded-2xl group inline-block self-center sm:self-auto"
                   >
                     <motion.span
                       variants={{
@@ -104,7 +104,7 @@ export default function Home() {
                       transition={{ duration: 0.4, ease: "easeInOut" }}
                       className="absolute left-0 top-0 h-full bg-white z-0"
                     />
-                    <span className="relative z-10 group-hover:text-black transition duration-300">
+                    <span className="relative z-10 group-hover:text-black transition duration-300 ">
                       View Resume
                     </span>
                   </motion.a>
