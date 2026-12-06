@@ -1,0 +1,55 @@
+@import "tailwindcss";
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: 'Poppins', sans-serif;
+}
+* {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+/* default (light) */
+body {
+  background-color: white;
+  color: black;
+}
+
+.marquee {
+  overflow: hidden;
+  width: 100%;
+  position: relative;
+  padding: 20px 0;
+}
+
+.track {
+  display: flex;
+  width: max-content;
+  animation: scroll 20s linear infinite;
+}
+
+.item {
+  padding: 10px 20px;
+  margin-right: 20px;
+  border: 1px solid white;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+/* pause on hover */
+.marquee:hover .track {
+  animation-play-state: paused;
+}
+
+/* 🔥 KEY PART */
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(calc(-1 * var(--scroll-width)));
+  }
+}
+
+
+
