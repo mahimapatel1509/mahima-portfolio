@@ -90,7 +90,7 @@ export default function Home() {
                       top: 0,
                       bottom: 0,
                     }}
-                    href="/resume.pdf"
+                    href="/Mahima_Resume.pdf"
                     download
                     target="_blank"
                     rel="noreferrer"
