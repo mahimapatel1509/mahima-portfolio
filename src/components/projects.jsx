@@ -36,18 +36,18 @@ export default function Projects() {
   const projects = [
     {
       id: 1,
-      title: "Tic-Tac-Toe React Game",
-      description: "An interactive Tic-Tac-Toe game built with React featuring smooth gameplay, win detection, and a clean, modern UI with dark theme.",
+      title: "Interior Design E-commerce Website",
+      description: "A modern e-commerce website for an interior design business with a focus on showcasing products and providing a seamless shopping experience.",
       techStack: ["React", "JavaScript", "CSS", "Vite"],
       features: [
-        "Interactive 3x3 game board with click-to-play functionality",
-        "Automatic win detection for all possible winning combinations",
-        "Game reset functionality",
-        "Responsive design with modern UI",
-        "Player turn indicators and congratulations messages"
+        "Interactive product browsing and filtering",
+        "User-friendly shopping cart and checkout process",
+        "Responsive design for all devices",
+        "Modern UI with a clean, professional look",
+        "Used sample data to build reusable components, layouts, and interactions for testing and preview purposes."
       ],
-      githubUrl: "https://github.com/mahimapatel1509/Tic-Tac-Toe-React-Game",
-      liveUrl: "https://mahimapatel1509.github.io/Tic-Tac-Toe-React-Game",
+      githubUrl: "https://github.com/mahimapatel1509/interior-landing-page.git",
+      liveUrl: "https://6b157d67332f4f0aedfd3318--visionary-pegasus-bd780b.netlify.app/",
       image: heroImg,
     },
     {

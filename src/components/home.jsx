@@ -6,6 +6,7 @@ import StaggerGroup from "./staggerGroup";
 import AnimatedItem from "./animatedItems";
 import { useNavigate } from "react-router-dom";
 
+
 export default function Home() {
   const scrollYProgress = useScroll().scrollYProgress;
   const { themeClasses } = useContext(ThemeContext);
@@ -90,10 +91,10 @@ export default function Home() {
                       top: 0,
                       bottom: 0,
                     }}
-                    href="/Mahima_Resume.pdf"
-                    download
-                    target="_blank"
-                    rel="noreferrer"
+                      href="/Mahima_Resume.pdf"
+  target="_blank"
+  rel="noreferrer"
+  download="Mahima_Resume.pdf"
                     className="relative overflow-hidden px-5 py-2 border rounded-2xl group inline-block self-center sm:self-auto"
                   >
                     <motion.span
