@@ -12,6 +12,7 @@ export default function Home() {
   const { themeClasses } = useContext(ThemeContext);
   const navigate = useNavigate()
 
+
   return (
     <>
       <AnimatedSection
@@ -27,9 +28,11 @@ export default function Home() {
         <div className="w-full text-center">
           <StaggerGroup>
             <AnimatedItem>
+              
               <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold whitespace-nowrap">
                 Hello, I'm Mahima
               </h1>
+            
             </AnimatedItem>
 
             <AnimatedItem>
@@ -91,10 +94,12 @@ export default function Home() {
                       top: 0,
                       bottom: 0,
                     }}
-                      href="/Mahima_Resume.pdf"
+                      
+                 href="/Mahima_Resume.pdf"
   target="_blank"
-  rel="noreferrer"
-  download="Mahima_Resume.pdf"
+  rel="noopener noreferrer"
+  
+ 
                     className="relative overflow-hidden px-5 py-2 border rounded-2xl group inline-block self-center sm:self-auto"
                   >
                     <motion.span

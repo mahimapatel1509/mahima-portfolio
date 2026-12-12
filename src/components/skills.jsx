@@ -23,6 +23,7 @@ export default function Skills() {
     const width = track.scrollWidth / 2;
 
     track.style.setProperty("--scroll-width", `${width}px`);
+    
   }, []);
 
   return (

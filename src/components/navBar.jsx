@@ -150,19 +150,7 @@ export default function NavBar() {
           >
             Contact
           </MotionNavLink>
-          <MotionNavLink
-            whileHover={{
-              scale: 1.1,
-
-              transition: { duration: 0.1 },
-            }}
-            transition={{ duration: 0.5 }}
-            to="/footer"
-            className={navStyle}
-            onClick={() => setMenuOpen(false)}
-          >
-            Resume
-          </MotionNavLink>
+         
 
           <div className="flex gap-4">
             <button

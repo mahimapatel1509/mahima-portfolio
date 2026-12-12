@@ -7,7 +7,7 @@ import ContactPage from "./pages/contactPage";
 import ProjectPage from "./pages/projectPage";
 import Faq from "./components/faq";
 import Footer from "./components/footer";
-import AnimatedCursor from "./components/animatedCursor";
+
 import { useEffect } from "react";
 
 function App() {
@@ -20,12 +20,11 @@ function App() {
 
   return (
     <>
-      <AnimatedCursor />
+     
       <NavBar />
 
 <Routes>
   <Route path="/" element={<HomePage/>}/>
-
     <Route path="/about" element={<AboutPage/>}/>
       <Route path="/contact" element={<ContactPage/>}/>
       <Route path="/projects" element={<ProjectPage/>}/>

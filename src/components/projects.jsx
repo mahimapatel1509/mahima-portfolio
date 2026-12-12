@@ -4,7 +4,7 @@ import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
 import AnimatedSection from "./animatedSection";
 import StaggerGroup from "./staggerGroup";
 import AnimatedItem from "./animatedItems";
-import heroImg from "../assets/hero.png";
+import interiorImg from "../assets/interiorimg.png";
 import photographyImg from "../assets/photography.png";
 import { motion } from "framer-motion";
 import saasImg from "../assets/saasLandingPage.png";
@@ -48,7 +48,7 @@ export default function Projects() {
       ],
       githubUrl: "https://github.com/mahimapatel1509/interior-landing-page.git",
       liveUrl: "https://6b157d67332f4f0aedfd3318--visionary-pegasus-bd780b.netlify.app/",
-      image: heroImg,
+      image: interiorImg,
     },
     {
       id: 2,
